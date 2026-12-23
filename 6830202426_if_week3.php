@@ -22,6 +22,7 @@ if ($paymentMethod === "promptpay") {
     echo "ชำระเงินด้วย PromptPay";
 }
 ?>
+
 //PHP If...Else
 <?php
 $total = 750;
